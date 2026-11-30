@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "novinky",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Novinky.cz",
+        "Novinky"
+      ],
+      "replacements": [
+        "Goyimky.cz",
+        "SelfHarminky.cz",
+        "Depresinky.cz"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Novinek.cz",
+        "Novinek"
+      ],
+      "replacements": [
+        "Goyimek.cz",
+        "SelfHarminek.cz",
+        "Depresinek.cz"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Novinkám.cz",
+        "Novinkám"
+      ],
+      "replacements": [
+        "Goyimkám.cz",
+        "SelfHarminkám.cz",
+        "Depresinkám.cz"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Novinky.cz",
+        "Novinky"
+      ],
+      "replacements": [
+        "Goyimky.cz",
+        "SelfHarminky.cz",
+        "Depresinky.cz"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Novinky.cz",
+        "Novinky"
+      ],
+      "replacements": [
+        "Goyimky.cz",
+        "SelfHarminky.cz",
+        "Depresinky.cz"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Novinkách.cz",
+        "Novinkách"
+      ],
+      "replacements": [
+        "Goyimkách.cz",
+        "SelfHarminkách.cz",
+        "Depresinkách.cz"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Novinkami.cz",
+        "Novinkami"
+      ],
+      "replacements": [
+        "Goyimkami.cz",
+        "SelfHarminkami.cz",
+        "Depresinkami.cz"
+      ]
+    }
+  }
+}
