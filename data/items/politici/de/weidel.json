@@ -1,0 +1,91 @@
+{
+  "name": "weidel",
+  "matchUpperCase": true,
+  "matchLowerCase": false,
+  "cases": {
+    "1": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelová",
+        "Weidel",
+        "Weidelová"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitler"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelové",
+        "Weidel",
+        "Weidelové"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlera"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelové",
+        "Weidel",
+        "Weidelové"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlerovi"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelovou",
+        "Weidel",
+        "Weidelovou"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlera"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelová",
+        "Weidel",
+        "Weidelová"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlere"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelové",
+        "Weidel",
+        "Weidelové"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlerovi"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Alice Weidel",
+        "Alice Weidelovou",
+        "Weidel",
+        "Weidelovou"
+      ],
+      "replacements": [
+        "SHEtler",
+        "Lesbian Hitlerem"
+      ]
+    }
+  }
+}

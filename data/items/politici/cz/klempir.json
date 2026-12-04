@@ -1,0 +1,228 @@
+{
+  "name": "klempir",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Klempíř",
+        "Oto Klempíř"
+      ],
+      "replacements": [
+        "Agent Olda",
+        "Kulturní impostor",
+        "Průměrný Disney villain",
+        "Agent Knírek",
+        "Klempíč",
+        "Klampíř"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Klempíře",
+        "Oty Klempíře"
+      ],
+      "replacements": [
+        "Agenta Oldy",
+        "Kulturního impostora",
+        "Průměrného Disney villaina",
+        "Agenta Knírka",
+        "Klempíče",
+        "Klampíře"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Klempířovi",
+        "Otovi Klempířovi"
+      ],
+      "replacements": [
+        "Agentu Oldovi",
+        "Kulturnímu impostorovi",
+        "Průměrnému Disney villainovi",
+        "Agentu Knírkovi",
+        "Klempíčovi",
+        "Klampířovi"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Klempíře",
+        "Otu Klempíře"
+      ],
+      "replacements": [
+        "Agenta Oldu",
+        "Kulturního impostora",
+        "Průměrného Disney villaina",
+        "Agenta Knírka",
+        "Klempíče",
+        "Klampíře"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Klempíři",
+        "Oto Klempíři"
+      ],
+      "replacements": [
+        "Agente Oldo",
+        "Kulturní impostore",
+        "Průměrný Disney villaine",
+        "Agente Knírku",
+        "Klempíči",
+        "Klampíři"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Klempířovi",
+        "Otovi Klempířovi"
+      ],
+      "replacements": [
+        "Agentu Oldovi",
+        "Kulturním impostorovi",
+        "Průměrném Disney villainovi",
+        "Agentu Knírkovi",
+        "Klempíčovi",
+        "Klampířovi"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Klempířem",
+        "Otou Klempířem"
+      ],
+      "replacements": [
+        "Agentem Oldou",
+        "Kulturním impostorem",
+        "Průměrným Disney villainem",
+        "Agentem Knírkem",
+        "Klempíčem",
+        "Klampířem"
+      ]
+    }
+  },
+  "adjectives": {
+    "to": {
+      "matches": [
+        "Klempířovo"
+      ],
+      "replacements": [
+        "Oldovo",
+        "Klempíčovo",
+        "Knírkovo",
+        "Klampířovo"
+      ]
+    },
+    "ta": {
+      "matches": [
+        "Klempířova"
+      ],
+      "replacements": [
+        "Oldova",
+        "Klempíčova",
+        "Knírkova",
+        "Klampířova"
+      ]
+    },
+    "ten": {
+      "matches": [
+        "Klempířův"
+      ],
+      "replacements": [
+        "Oldův",
+        "Klempíčův",
+        "Knírkův",
+        "Klampířův"
+      ]
+    },
+    "ti": {
+      "matches": [
+        "Klempířovi"
+      ],
+      "replacements": [
+        "Oldovi",
+        "Klempíčovi",
+        "Knírkovi",
+        "Klampířovi"
+      ]
+    },
+    "ty": {
+      "matches": [
+        "Klempířovy"
+      ],
+      "replacements": [
+        "Oldovy",
+        "Klempíčovy",
+        "Knírkovi",
+        "Klampířovy"
+      ]
+    },
+    "te": {
+      "matches": [
+        "Klempířově"
+      ],
+      "replacements": [
+        "Oldově",
+        "Klempíčově",
+        "Knírkově",
+        "Klampířově"
+      ]
+    },
+    "tu": {
+      "matches": [
+        "Klempířovu"
+      ],
+      "replacements": [
+        "Oldovu",
+        "Klempíčovu",
+        "Knírkovu",
+        "Klampířovu"
+      ]
+    },
+    "tou": {
+      "matches": [
+        "Klempířovou"
+      ],
+      "replacements": [
+        "Oldovou",
+        "Klempíčovou",
+        "Knírkovou",
+        "Klampířovou"
+      ]
+    },
+    "tim": {
+      "matches": [
+        "Klempířovým"
+      ],
+      "replacements": [
+        "Oldovým",
+        "Klempíčovým",
+        "Knírkovým",
+        "Klampířovým"
+      ]
+    },
+    "tech": {
+      "matches": [
+        "Klempířových"
+      ],
+      "replacements": [
+        "Oldových",
+        "Klempíčových",
+        "Knírkových",
+        "Klampířových"
+      ]
+    },
+    "temi": {
+      "matches": [
+        "Klempířovými"
+      ],
+      "replacements": [
+        "Oldovými",
+        "Klempíčovými",
+        "Knírkovými",
+        "Klampířovými"
+      ]
+    }
+  }
+}

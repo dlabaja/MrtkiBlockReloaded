@@ -124,7 +124,7 @@ tady je příklad:
 }
 
 vygeneruj mi to pro 
-<matches>
-<replacements>
+Juchelka
+Ministr švarcsystému
 
-přídavná jména: <adjectives>
+přídavná jména: nic

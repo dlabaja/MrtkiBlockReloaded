@@ -1,0 +1,72 @@
+{
+  "name": "juchelka",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Aleš Juchelka",
+        "Juchelka"
+      ],
+      "replacements": [
+        "Ministr švarcsystému"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Aleše Juchelky",
+        "Juchelky"
+      ],
+      "replacements": [
+        "Ministra švarcsystému"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Aleši Juchelkovi",
+        "Alešovi Juchelkovi",
+        "Juchelkovi"
+      ],
+      "replacements": [
+        "Ministru švarcsystému"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Aleše Juchelku",
+        "Juchelku"
+      ],
+      "replacements": [
+        "Ministra švarcsystému"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Aleši Juchelko",
+        "Juchelko"
+      ],
+      "replacements": [
+        "Ministře švarcsystému"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Aleši Juchelkovi",
+        "Alešovi Juchelkovi",
+        "Juchelkovi"
+      ],
+      "replacements": [
+        "Ministru švarcsystému"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Alešem Juchelkou",
+        "Juchelkou"
+      ],
+      "replacements": [
+        "Ministrem švarcsystému"
+      ]
+    }
+  }
+}
