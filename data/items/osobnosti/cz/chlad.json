@@ -1,0 +1,169 @@
+{
+  "name": "chlad",
+  "matchUpperCase": true,
+  "matchLowerCase": false,
+  "cases": {
+    "1": {
+      "matches": [
+        "Richard Chlad",
+        "Chlad"
+      ],
+      "replacements": [
+        "Richard Smrad",
+        "Sběratel nevkusných bot"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Richarda Chlada",
+        "Chlada"
+      ],
+      "replacements": [
+        "Richarda Smrada",
+        "Sběratele nevkusných bot"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Richardu Chladovi",
+        "Richardovi Chladovi",
+        "Chladovi"
+      ],
+      "replacements": [
+        "Richardu Smradovi",
+        "Sběrateli nevkusných bot"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Richarda Chlada",
+        "Chlada"
+      ],
+      "replacements": [
+        "Richarda Smrada",
+        "Sběratele nevkusných bot"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Richarde Chlade",
+        "Chlade"
+      ],
+      "replacements": [
+        "Richarde Smrade",
+        "Sběrateli nevkusných bot"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Richardu Chladovi",
+        "Richardovi Chladovi",
+        "Chladovi"
+      ],
+      "replacements": [
+        "Richardovi Smradovi",
+        "Sběrateli nevkusných bot"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Richardem Chladem",
+        "Chladem"
+      ],
+      "replacements": [
+        "Richardem Smradem",
+        "Sběratelem nevkusných bot"
+      ]
+    }
+  },
+  "adjectives": {
+    "to": {
+      "matches": [
+        "Chladovo"
+      ],
+      "replacements": [
+        "Smradovo"
+      ]
+    },
+    "ta": {
+      "matches": [
+        "Chladova"
+      ],
+      "replacements": [
+        "Smradova"
+      ]
+    },
+    "ten": {
+      "matches": [
+        "Chladův"
+      ],
+      "replacements": [
+        "Smradův"
+      ]
+    },
+    "ti": {
+      "matches": [
+        "Chladovi"
+      ],
+      "replacements": [
+        "Smradovi"
+      ]
+    },
+    "ty": {
+      "matches": [
+        "Chladovy"
+      ],
+      "replacements": [
+        "Smradovy"
+      ]
+    },
+    "te": {
+      "matches": [
+        "Chladově"
+      ],
+      "replacements": [
+        "Smradově"
+      ]
+    },
+    "tu": {
+      "matches": [
+        "Chladovu"
+      ],
+      "replacements": [
+        "Smradovu"
+      ]
+    },
+    "tou": {
+      "matches": [
+        "Chladovou"
+      ],
+      "replacements": [
+        "Smradovou"
+      ]
+    },
+    "tim": {
+      "matches": [
+        "Chladovým"
+      ],
+      "replacements": [
+        "Smradovým"
+      ]
+    },
+    "tech": {
+      "matches": [
+        "Chladových"
+      ],
+      "replacements": [
+        "Smradových"
+      ]
+    },
+    "temi": {
+      "matches": [
+        "Chladovými"
+      ],
+      "replacements": [
+        "Smradovými"
+      ]
+    }
+  }
+}

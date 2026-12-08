@@ -1,0 +1,213 @@
+{
+  "name": "zuna",
+  "matchUpperCase": true,
+  "matchLowerCase": false,
+  "cases": {
+    "1": {
+      "matches": [
+        "Jaromír Zůna",
+        "Zůna"
+      ],
+      "replacements": [
+        "Fackovací panák",
+        "Ministr kapitulace",
+        "Víchův maňásek",
+        "Ministr důstojnosti",
+        "Tomiova rohožka",
+        "Atrapa generála",
+        "Jaromír Zlůna"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Jaromíra Zůny",
+        "Zůny"
+      ],
+      "replacements": [
+        "Fackovacího panáka",
+        "Ministra kapitulace",
+        "Víchova maňáska",
+        "Ministra důstojnosti",
+        "Tomiovy rohožky",
+        "Atrapy generála",
+        "Jaromíra Zlůny"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Jaromíru Zůnovi",
+        "Zůnovi"
+      ],
+      "replacements": [
+        "Fackovacímu panákovi",
+        "Ministru kapitulace",
+        "Víchovu maňáskovi",
+        "Ministru důstojnosti",
+        "Tomiově rohožce",
+        "Atrapě generála",
+        "Jaromíru Zlůnovi"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Jaromíra Zůnu",
+        "Zůnu"
+      ],
+      "replacements": [
+        "Fackovacího panáka",
+        "Ministra kapitulace",
+        "Víchova maňáska",
+        "Ministra důstojnosti",
+        "Tomiovu rohožku",
+        "Atrapa generála",
+        "Jaromíra Zlůnu"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Jaromíre Zůno",
+        "Zůno"
+      ],
+      "replacements": [
+        "Fackovací panáku",
+        "Ministře kapitulace",
+        "Víchův maňásku",
+        "Ministře důstojnosti",
+        "Tomiova rohožko",
+        "Atrapo generála",
+        "Jaromíre Zlůno"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Jaromírovi Zůnovi",
+        "Zůnovi"
+      ],
+      "replacements": [
+        "Fackovacím panákovi",
+        "Ministru kapitulace",
+        "Víchovu maňáskovi",
+        "Ministru důstojnosti",
+        "Tomiově rohožce",
+        "Atrapě generála",
+        "Jaromírovi Zlůnovi"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Jaromírem Zůnou",
+        "Zůnou"
+      ],
+      "replacements": [
+        "Fackovacím panákem",
+        "Ministrem kapitulace",
+        "Víchovým maňáskem",
+        "Ministrem důstojnosti",
+        "Tomiovou rohožkou",
+        "Atrapou generála",
+        "Jaromírem Zlůnou"
+      ]
+    }
+  },
+  "adjectives": {
+    "to": {
+      "matches": [
+        "Zůnovo"
+      ],
+      "replacements": [
+        "Rohožkovo",
+        "Zlůnovo"
+      ]
+    },
+    "ta": {
+      "matches": [
+        "Zůnova"
+      ],
+      "replacements": [
+        "Rohožkova",
+        "Zlůnova"
+      ]
+    },
+    "ten": {
+      "matches": [
+        "Zůnův"
+      ],
+      "replacements": [
+        "Rohožkův",
+        "Zlůnův"
+      ]
+    },
+    "ti": {
+      "matches": [
+        "Zůnovi"
+      ],
+      "replacements": [
+        "Rohožkovi",
+        "Zlůnovi"
+      ]
+    },
+    "ty": {
+      "matches": [
+        "Zůnovy"
+      ],
+      "replacements": [
+        "Rohožkovy",
+        "Zlůnovy"
+      ]
+    },
+    "te": {
+      "matches": [
+        "Zůnově"
+      ],
+      "replacements": [
+        "Rohožkově",
+        "Zlůnově"
+      ]
+    },
+    "tu": {
+      "matches": [
+        "Zůnovu"
+      ],
+      "replacements": [
+        "Rohožkovu",
+        "Zlůnovu"
+      ]
+    },
+    "tou": {
+      "matches": [
+        "Zůnovou"
+      ],
+      "replacements": [
+        "Rohožkovou",
+        "Zlůnovou"
+      ]
+    },
+    "tim": {
+      "matches": [
+        "Zůnovým"
+      ],
+      "replacements": [
+        "Rohožkovým",
+        "Zlůnovým"
+      ]
+    },
+    "tech": {
+      "matches": [
+        "Zůnových"
+      ],
+      "replacements": [
+        "Rohožkových",
+        "Zlůnových"
+      ]
+    },
+    "temi": {
+      "matches": [
+        "Zůnovými"
+      ],
+      "replacements": [
+        "Rohožkovými",
+        "Zlůnovými"
+      ]
+    }
+  }
+}

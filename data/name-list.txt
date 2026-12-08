@@ -1,4 +1,4 @@
-Část přezdívek byla převzata z původního MrtkiBlock rozšíření, část vymyslela komunita nebo lidé v diskuzích na Novinkách...
+Část přezdívek byla převzata z původního MrtkiBlock rozšíření, část vymyslela komunita, podcast Roast, nebo lidé v diskuzích na Novinkách...
 
 agrofert - ANOfert; Agrofent
 bobosikova - Zoufalá bez koryta; Politická fosílie; Oportunistická krysa; Putinova předkožka; Kandidátka na všechno a za cokoli; Influencerka pro dezoláty
@@ -7,12 +7,13 @@ bartos - Král diskoték; Ten s drony na hlavě; Zkuřka; Harmonikář od Rakuš
 benda - Inventární číslo sněmovny; Zaprášený exponát; Poslanec s prošlým datem spotřeby; Politik bez minimální trvanlivosti; Prachová pavučina; Starověký artefakt; Uniklá muzejní expozice
 blatny - Gargamel; Zlatonka s ušima; Ministr zdravotnictví číslo 14855
 blazek - Don Pablo; Popularizátor kryptoměn
+chlad - Richard Smrad; Sběratel nevkusných bot
 cibulka - Agent KGB/GRU; Pravý BLOK na Facebooku; Siderické kyvadélko; Psychotronik; Ruský fízl
 david - Vladimír Štencl; Born to be Klub 27; Kulturní hříšník; Ten co chce rakovinu způsobovat nonstop; Zpěvák ČSSD; Český Slavík Penny Market; Vykopávka z Penny Marketu; Prodavač hrnců a kompotů; Dítě rudého Ráje; Největší z nálezů a ztrát
 duka - Pedofilní arcibiskup; Církevní zatajovač; Arciprasman Duka; Ztělesnění obžerství
 feri - Úplně nahej; Predátor z Teplic; Ten co neuhne
 ferjencik - Ježíš Torrentus; Piratebay admin
-fiala - Psí suchar; Ztělesnění nudy; Reklama na Ferrero; Profesor "Jedu poprvé na eskalátoru"; Skejťák v saku; Petr Piala; 6-7 piv; "My neseme Staropramen"
+fiala - Psí suchar; Ztělesnění nudy; Reklama na Ferrero; Profesor "Jedu poprvé na eskalátoru"; Skejťák v saku; Petr Piala; 6-7 piv; "My neseme Staropramen"; Profesor Nutella
 filip - Agent Falmer; Rudý nok; Třešňová stolice
 foldyna - Koště; Obránce tradiční rodiny; Noční vlk na prdeli; Bouchač na mopedu; Zapařená řiť
 gambrinus - Gambrihnus
@@ -29,7 +30,7 @@ koudelka - Vrchní čučkař
 krajco - Generátor náhodných slov; Písmenková polévka; Ten co prdí do hrnce
 kalousek - Arcikacíř Mirek; Kalůsek; Ňajvětšej kreminálník; Zloděj zlodějský; Těn ožrala; Padákový zabiják; Viník našich posraných životů; sTe KOkoTi
 klaus - Kikina; Latentní teplouš; Sběratel propisek; Národní ostuda; Čuchač k hovnu; Růžový jednorožec; Důkaz globálního oteplování; Turkova chůva
-klempir - Agent Olda; Kulturní impostor; Průměrný Disney villain; Agent Knírek; Klempíč; Klampíř
+klempir - Agent Olda; Kulturní impostor; Průměrný Disney villain; Agent Knírek; Klempíč; Klampíř; Moto Klempíř; S Čestmírem fOto
 konecna - Blonďatý krtek; Putinova děvka; Šilhavá rachejtle; Skřítek Racochejl; Pavlačová štěkna; Rudý Krtek; Potvrzení teorie podkovy
 landa - Daniel Kukluxklanda; Bílej jezdec Rallye; Kouzelník Glandalf; Daniel Palanda; Mr. Proper; Strýček Fester
 lipovska - Frý sPíč Absolutist; Ošklivka Betty; Strašidlo z České Televize; Reklama na bouřku; Wednesday Addamsová; Frankensteinova nevěsta; Požíračka duší; La Muerte; Carol Pifková
@@ -54,13 +55,13 @@ paroubek - Sexy mozek; Mistr dechových cvičení s černým páskem; Prase brad
 prymula - Generál zdravotnictví; Promořovatel republiky; Hradfest partylife; Předloha pro kuželkářskou kouli; Zavírač; Návštěvník restaurací; Prymalex
 putin - Drážďanský rozvědčík; 5D šachista z Kremlu; Gerontní Napoleon; Put-In; Pootin; Dědek z bunkru; Ivan Hrozný z Wishe; Třídenní operace prostaty; Adolf Putler
 ringo-cech - Ten co držel pero, ale nepodepsal; Autor obrázku Zvířatka obdivují autoportrét; Vepřo knedlo Ringo; Milošův simp
-rajchl - Pornoherec; Bezzubý prostitut; Předseda PoRnO; JáJsemPrávník; Jindřich Štrajchl; Russia's greatest warrior; Pornoslanec
+rajchl - Pornoherec; Bezzubý prostitut; Předseda PoRnO; JáJsemPrávník; Jindřich Štrajchl; Russia's greatest warrior; Pornoslanec; Jindolf
 rakusan - Český Steve Buscemi; Gordon Freeman; Bohatá nevěsta; Kup jim ty kalhoty
 rath - Sedmička v krabici; Fackovací panák; Tradice z krabice
 rozner - Ministr zabrušování; Úplně jakoby nesouhlasitel; Stínový ministr kultury; Vesnický manažer; Generátor náhodných slov
 starobrno - Starobahno
 soukup - Větroplach; Debatér sám se sebou; Dvouprocentní premiér; Oportunistická svině; Majitel největší čínské investice v ČR; Hvězda ČSFD
-schillerova - Ministryně Instagramu; Candy crush šampiónka; Miss Gerontia; Dluhový schodek; Tiktok tanečnice; Hranolka; Dlužena; Alenka v říši dluhů; Dluhová víla
+schillerova - Ministryně Instagramu; Candy crush šampiónka; Miss Gerontia; Dluhový schodek; Tiktok tanečnice; Hranolka; Dlužena; Alenka v říši dluhů; Dluhová víla; Růžová Kalkulka
 semelova - Kuřba za pade; Rudá Marta; Krvavá Mary; Red Widow; Jsem Váš hlas; Zhouba Horákové; Gulagmamá
 sevcik - Andropauza; JáJsemEkonom; Just one more dluh bro; Šel jsem zrovna kolem
 smarda - Poslední zhasne; Ten co zbyl po ČSSD
@@ -82,5 +83,6 @@ volny - Mgr. Parakotoul vzad; Obchodník s chudobou; Výtržník a taky trochu p
 vondracek - Burešův marigold; Majitel nejhezčího prostředníčku ve sněmovně; Adrenalinový lezec po lavicích sněmovny; Bard bez talentu
 vystrcil - Agresivní sysel; Taiwanský simp; Kubera light
 vance - Pan Vajíčko; DJ Vance; Gaučový deviant; Americká elegie; Příčina globálního oteplování; Houbička v kelímku; Couchmaxxer; Postrach všech gaučů; Prci prci pohovky
-weidel - SHEtler; Lesbian Hitler
+weidel - SHEtler; Lesbian Hitler; Shitler
 zeman - Vepřočlověk; Prognostický nekromancer; Pudinkový baron; Bubble bum; Starý jezevec; Ovar; Beznohý sprinter; Šáteček; Suchozemský plaz; Viróza; Polibek smrti; Vysočinský pirát; Loch Ness; Vodní tvor co nemá rád vodu; Lihoš Eman; Jožin z vysočinských bažin; Chrápající kupa hnoje nasáklá chlastem
+zuna - Fackovací panák; Ministr kapitulace; Víchův maňásek; Ministr důstojnosti; Tomiova rohožka; Atrapa generála; Jaromír Zlůna
