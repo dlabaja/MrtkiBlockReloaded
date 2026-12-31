@@ -6,85 +6,99 @@
     "1": {
       "matches": [
         "Vávra",
-        "Daniel Vávra"
+        "Daniel Vávra",
+        "Dan Vávra"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibon v Bentley",
         "Frý Spíč Mafia",
-        "Ban Vávra"
+        "Ban Vávra",
+        "Baniel Vávra"
       ]
     },
     "2": {
       "matches": [
         "Vávry",
-        "Daniela Vávry"
+        "Daniela Vávry",
+        "Dana Vávry"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibona v Bentley",
         "Frý Spíč Mafie",
-        "Bana Vávry"
+        "Bana Vávry",
+        "Baniela Vávry"
       ]
     },
     "3": {
       "matches": [
         "Vávrovi",
-        "Danielu Vávrovi"
+        "Danielu Vávrovi",
+        "Danu Vávrovi"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibonovi v Bentley",
         "Frý Spíč Mafii",
-        "Banu Vávrovi"
+        "Banu Vávrovi",
+        "Banielu Vávrovi"
       ]
     },
     "4": {
       "matches": [
         "Vávru",
-        "Daniela Vávru"
+        "Daniela Vávru",
+        "Dana Vávru"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibona v Bentley",
         "Frý Spíč Mafii",
-        "Bana Vávru"
+        "Bana Vávru",
+        "Baniela Vávru"
       ]
     },
     "5": {
       "matches": [
         "Vávro",
-        "Danieli Vávro"
+        "Danieli Vávro",
+        "Dane Vávro"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibone v Bentley",
         "Frý Spíč Mafie",
-        "Bane Vávro"
+        "Bane Vávro",
+        "Baniele Vávro"
       ]
     },
     "6": {
       "matches": [
         "Vávrovi",
-        "Danielu Vávrovi"
+        "Danielu Vávrovi",
+        "Danu Vávrovi"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibonovi v Bentley",
         "Frý Spíč Mafii",
-        "Banu Vávrovi"
+        "Banu Vávrovi",
+        "Banielu Vávrovi"
       ]
     },
     "7": {
       "matches": [
         "Vávrou",
-        "Danielem Vávrou"
+        "Danielem Vávrou",
+        "Danem Vávrou"
       ],
       "replacements": [
         "CEO sebereflexe",
         "Gibonem v Bentley",
         "Frý Spíč Mafií",
-        "Banem Vávrou"
+        "Banem Vávrou",
+        "Banielem Vávrou"
       ]
     }
   }

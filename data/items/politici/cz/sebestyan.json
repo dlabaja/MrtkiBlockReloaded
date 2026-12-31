@@ -1,0 +1,72 @@
+{
+  "name": "sebestyan",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Martin Šebestyán",
+        "Šebestyán"
+      ],
+      "replacements": [
+        "Ministr dotací pro Agrofert"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Martina Šebestyána",
+        "Šebestyána"
+      ],
+      "replacements": [
+        "Ministra dotací pro Agrofert"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Martinu Šebestyánovi",
+        "Martinovi Šebestyánovi",
+        "Šebestyánovi"
+      ],
+      "replacements": [
+        "Ministru dotací pro Agrofert"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Martina Šebestyána",
+        "Šebestyána"
+      ],
+      "replacements": [
+        "Ministra dotací pro Agrofert"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Martine Šebestyáne",
+        "Šebestyáne"
+      ],
+      "replacements": [
+        "Ministře dotací pro Agrofert"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Martinu Šebestyánovi",
+        "Martinovi Šebestyánovi",
+        "Šebestyánovi"
+      ],
+      "replacements": [
+        "Ministru dotací pro Agrofert"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Martinem Šebestyánem",
+        "Šebestyánem"
+      ],
+      "replacements": [
+        "Ministrem dotací pro Agrofert"
+      ]
+    }
+  }
+}

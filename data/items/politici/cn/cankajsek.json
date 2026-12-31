@@ -1,0 +1,70 @@
+{
+  "name": "cankajsek",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Čankajšek"
+      ],
+      "replacements": [
+        "ShanghaiShrek",
+        "Čangayšek"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Čankajška"
+      ],
+      "replacements": [
+        "ShanghaiShreka",
+        "Čangayška"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Čankajškovi"
+      ],
+      "replacements": [
+        "ShanghaiShrekovi",
+        "Čangayškovi"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Čankajška"
+      ],
+      "replacements": [
+        "ShanghaiShreka",
+        "Čangayška"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Čankajšku"
+      ],
+      "replacements": [
+        "ShanghaiShreku",
+        "Čangayšku"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Čankajškovi"
+      ],
+      "replacements": [
+        "ShanghaiShrekovi",
+        "Čangayškovi"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Čankajškem"
+      ],
+      "replacements": [
+        "ShanghaiShrekem",
+        "Čangayškem"
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "cerveny",
+  "matchUpperCase": true,
+  "matchLowerCase": false,
+  "cases": {
+    "1": {
+      "matches": [
+        "Červený",
+        "Igor Červený"
+      ],
+      "replacements": [
+        "Ministr krkonošských parkovišť",
+        "Ministr neživotního prostředí",
+        "Chladova štěnice",
+        "Ministr výfukových splodin",
+        "Ministr yperitu"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Červeného",
+        "Igora Červeného"
+      ],
+      "replacements": [
+        "Ministra krkonošských parkovišť",
+        "Ministra neživotního prostředí",
+        "Chladovy štěnice",
+        "Ministra výfukových splodin",
+        "Ministra yperitu"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Červenému",
+        "Igoru Červenému"
+      ],
+      "replacements": [
+        "Ministru krkonošských parkovišť",
+        "Ministru neživotního prostředí",
+        "Chladově štěnici",
+        "Ministru výfukových splodin",
+        "Ministru yperitu"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Červeného",
+        "Igora Červeného"
+      ],
+      "replacements": [
+        "Ministra krkonošských parkovišť",
+        "Ministra neživotního prostředí",
+        "Chladovu štěnici",
+        "Ministra výfukových splodin",
+        "Ministra yperitu"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Červený",
+        "Igore Červený"
+      ],
+      "replacements": [
+        "Ministře krkonošských parkovišť",
+        "Ministře neživotního prostředí",
+        "Chladova štěnice",
+        "Ministře výfukových splodin",
+        "Ministře yperitu"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Červeném",
+        "Igoru Červeném"
+      ],
+      "replacements": [
+        "Ministru krkonošských parkovišť",
+        "Ministru neživotního prostředí",
+        "Chladově štěnici",
+        "Ministru výfukových splodin",
+        "Ministru yperitu"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Červeným",
+        "Igorem Červeným"
+      ],
+      "replacements": [
+        "Ministrem krkonošských parkovišť",
+        "Ministrem neživotního prostředí",
+        "Chladovou štěnicí",
+        "Ministrem výfukových splodin",
+        "Ministrem yperitu"
+      ]
+    }
+  }
+}

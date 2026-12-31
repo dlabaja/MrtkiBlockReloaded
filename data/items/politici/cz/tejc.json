@@ -1,0 +1,91 @@
+{
+  "name": "tejc",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Jeroným Tejc",
+        "Tejc"
+      ],
+      "replacements": [
+        "Ministr nespravedlnosti",
+        "Ministr nezávislosti justice",
+        "Ministr pro Čapí záležitosti",
+        "Ministr ochrany střetu zájmů"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Jeronýma Tejce",
+        "Tejce"
+      ],
+      "replacements": [
+        "Ministra nespravedlnosti",
+        "Ministra nezávislosti justice",
+        "Ministra pro Čapí záležitosti",
+        "Ministra ochrany střetu zájmů"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Jeronýmovi Tejcovi",
+        "Tejcovi"
+      ],
+      "replacements": [
+        "Ministru nespravedlnosti",
+        "Ministru nezávislosti justice",
+        "Ministru pro Čapí záležitosti",
+        "Ministru ochrany střetu zájmů"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Jeronýma Tejce",
+        "Tejce"
+      ],
+      "replacements": [
+        "Ministra nespravedlnosti",
+        "Ministra nezávislosti justice",
+        "Ministra pro Čapí záležitosti",
+        "Ministra ochrany střetu zájmů"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Jeronýme Tejci",
+        "Tejci"
+      ],
+      "replacements": [
+        "Ministře nespravedlnosti",
+        "Ministře nezávislosti justice",
+        "Ministře pro Čapí záležitosti",
+        "Ministře ochrany střetu zájmů"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Jeronýmovi Tejcovi",
+        "Tejcovi"
+      ],
+      "replacements": [
+        "Ministru nespravedlnosti",
+        "Ministru nezávislosti justice",
+        "Ministru pro Čapí záležitosti",
+        "Ministru ochrany střetu zájmů"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Jeronýmem Tejcem",
+        "Tejcem"
+      ],
+      "replacements": [
+        "Ministrem nespravedlnosti",
+        "Ministrem nezávislosti justice",
+        "Ministrem pro Čapí záležitosti",
+        "Ministrem ochrany střetu zájmů"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "name": "mrazova",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Zuzana Mrázová",
+        "Mrázová"
+      ],
+      "replacements": [
+        "Ministryně obecních bytů",
+        "Ministryně černých staveb"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Zuzany Mrázové",
+        "Mrázové"
+      ],
+      "replacements": [
+        "Ministryně obecních bytů",
+        "Ministryně černých staveb"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Zuzaně Mrázové",
+        "Mrázové"
+      ],
+      "replacements": [
+        "Ministryni obecních bytů",
+        "Ministryni černých staveb"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Zuzanu Mrázovou",
+        "Mrázovou"
+      ],
+      "replacements": [
+        "Ministryni obecních bytů",
+        "Ministryni černých staveb"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Zuzano Mrázová",
+        "Mrázová"
+      ],
+      "replacements": [
+        "Ministryně obecních bytů",
+        "Ministryně černých staveb"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Zuzaně Mrázové",
+        "Mrázové"
+      ],
+      "replacements": [
+        "Ministryni obecních bytů",
+        "Ministryni černých staveb"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Zuzanou Mrázovou",
+        "Mrázovou"
+      ],
+      "replacements": [
+        "Ministryní obecních bytů",
+        "Ministryní černých staveb"
+      ]
+    }
+  }
+}

@@ -6,8 +6,7 @@
   "cases": {
     "1": {
       "matches": [
-        "Novinky.cz",
-        "Novinky"
+        "Novinky.cz"
       ],
       "replacements": [
         "Goyimky.cz",
@@ -17,8 +16,7 @@
     },
     "2": {
       "matches": [
-        "Novinek.cz",
-        "Novinek"
+        "Novinek.cz"
       ],
       "replacements": [
         "Goyimek.cz",
@@ -28,8 +26,7 @@
     },
     "3": {
       "matches": [
-        "Novinkám.cz",
-        "Novinkám"
+        "Novinkám.cz"
       ],
       "replacements": [
         "Goyimkám.cz",
@@ -39,8 +36,7 @@
     },
     "4": {
       "matches": [
-        "Novinky.cz",
-        "Novinky"
+        "Novinky.cz"
       ],
       "replacements": [
         "Goyimky.cz",
@@ -50,8 +46,7 @@
     },
     "5": {
       "matches": [
-        "Novinky.cz",
-        "Novinky"
+        "Novinky.cz"
       ],
       "replacements": [
         "Goyimky.cz",
@@ -61,8 +56,7 @@
     },
     "6": {
       "matches": [
-        "Novinkách.cz",
-        "Novinkách"
+        "Novinkách.cz"
       ],
       "replacements": [
         "Goyimkách.cz",
@@ -72,8 +66,7 @@
     },
     "7": {
       "matches": [
-        "Novinkami.cz",
-        "Novinkami"
+        "Novinkami.cz"
       ],
       "replacements": [
         "Goyimkami.cz",

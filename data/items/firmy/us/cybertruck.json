@@ -1,0 +1,98 @@
+{
+  "name": "cybertruck",
+  "matchUpperCase": true,
+  "matchLowerCase": true,
+  "cases": {
+    "1": {
+      "matches": [
+        "Cybertruck",
+        "Tesla Cybertruck"
+      ],
+      "replacements": [
+        "Swasticar",
+        "Cyberjunk",
+        "Cybercrap",
+        "Kráječ zeleniny",
+        "CyberRust"
+      ]
+    },
+    "2": {
+      "matches": [
+        "Cybertrucku",
+        "Tesly Cybertruck"
+      ],
+      "replacements": [
+        "Swasticaru",
+        "Cyberjunku",
+        "Cybercrapu",
+        "Kráječe zeleniny",
+        "CyberRustu"
+      ]
+    },
+    "3": {
+      "matches": [
+        "Cybertrucku",
+        "Tesle Cybertruck"
+      ],
+      "replacements": [
+        "Swasticaru",
+        "Cyberjunku",
+        "Cybercrapu",
+        "Kráječi zeleniny",
+        "CyberRustu"
+      ]
+    },
+    "4": {
+      "matches": [
+        "Cybertruck",
+        "Tesla Cybertruck"
+      ],
+      "replacements": [
+        "Swasticar",
+        "Cyberjunk",
+        "Cybercrap",
+        "Kráječ zeleniny",
+        "CyberRust"
+      ]
+    },
+    "5": {
+      "matches": [
+        "Cybertrucku",
+        "Teslo Cybertruck"
+      ],
+      "replacements": [
+        "Swasticaru",
+        "Cyberjunku",
+        "Cybercrapu",
+        "Kráječi zeleniny",
+        "CyberRustu"
+      ]
+    },
+    "6": {
+      "matches": [
+        "Cybertrucku",
+        "Tesle Cybertruck"
+      ],
+      "replacements": [
+        "Swasticaru",
+        "Cyberjunku",
+        "Cybercrapu",
+        "Kráječi zeleniny",
+        "CyberRustu"
+      ]
+    },
+    "7": {
+      "matches": [
+        "Cybertruckem",
+        "Teslou Cybertruck"
+      ],
+      "replacements": [
+        "Swasticarem",
+        "Cyberjunkem",
+        "Cybercrapem",
+        "Kráječem zeleniny",
+        "CyberRustem"
+      ]
+    }
+  }
+}
